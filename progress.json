@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T00:26:41.663Z",
+  "generated_at": "2026-12-02T05:18:00.890Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -47,9 +47,9 @@
       "url": "https://www.deep-ml.com/problems/24",
       "path": "problems/0024-single-neuron",
       "first_solved_at": "2026-11-25T00:26:41.077Z",
-      "last_pushed_at": "2026-11-25T00:26:41.077Z",
+      "last_pushed_at": "2026-12-02T05:18:00.926Z",
       "language": "python",
-      "lines": 22
+      "lines": 13
     }
   }
 }
